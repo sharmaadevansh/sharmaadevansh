@@ -81,17 +81,6 @@ GitHub Analytics
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=sharmaadevansh&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9D1D9"/>
 </div>
 
-yamlLearning:
-  - Advanced system design
-  - Applied deep learning for financial data
-Exploring:
-  - LLM tool-use and agentic workflows
-  - Cloud-native deployment patterns
-Open To:
-  - Software Engineering roles
-  - AI/ML Engineering roles
-  - Open source collaboration
-
 
 Connect
 
