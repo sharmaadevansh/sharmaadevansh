@@ -21,12 +21,15 @@
 
 About Me
 
-I'm a software engineer focused on building AI-powered products end to end —
-from model integration and data pipelines to polished, production-grade UI.
+I'm a B.Tech Computer Science student passionate about full-stack development, AI-powered applications, and competitive programming. I enjoy solving complex algorithmic problems and building scalable software that combines strong backend systems with intuitive user experiences.
 
-I work across the full stack, with a particular interest in AI/ML-driven applications, financial and data-heavy products, and developer tooling. I care about clean architecture, measurable impact, and shipping software that people actually use — not just demos.
+My interests span modern web technologies, AI/ML integration, system design, and data-driven applications. I enjoy working across the entire development lifecycle—from designing APIs and databases to building responsive frontends and deploying production-ready applications. I value clean architecture, efficient code, and creating solutions that deliver real-world impact.
 
-My recent work includes an AI-powered investment analytics platform (built during my B.Tech coursework) that pulls live market data, computes portfolio insights, and presents them through a real-time dashboard — a good example of how I like to combine applied ML, API integration, and frontend craftsmanship into one coherent product.
+Alongside development, I actively practice data structures and algorithms through competitive programming and LeetCode, continuously strengthening my problem-solving and optimization skills.
+
+One of my notable projects is an AI-powered investment analytics platform that integrates live market data, generates portfolio insights, and visualizes analytics through a real-time dashboard. The project reflects my interest in combining AI, finance, API integrations, and modern web development to build practical, user-focused products.
+
+I'm currently focused on deepening my expertise in full-stack development, system design, and AI while preparing for software engineering internships and placement opportunities.
 
 Open To:
 
@@ -81,9 +84,6 @@ GitHub Analytics
 yamlLearning:
   - Advanced system design
   - Applied deep learning for financial data
-Building:
-  - AI-integrated full-stack products
-  - Personal portfolio projects
 Exploring:
   - LLM tool-use and agentic workflows
   - Cloud-native deployment patterns
