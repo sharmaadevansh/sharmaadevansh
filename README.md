@@ -1,98 +1,155 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Devansh%20%7C%20Software%20Engineer&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%2F%20ML%20%C2%B7%20Full%20Stack%20%C2%B7%20Product%20Engineering&descAlignY=55&descSize=18" width="100%"/>
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+intelligent+full-stack+products;AI%2FML+%2B+Web+Engineering;Turning+ideas+into+shipped+software" alt="Typing SVG" />
+
+# DEVANSH SHARMA
+
+### Software Engineer | Full Stack Development | AI Engineering
+
+Building scalable applications, intelligent products, and meaningful software solutions.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/sharmaadevansh">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
-<br/>
-<img src="https://img.shields.io/badge/B.Tech-Computer%20Science-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white"/>
-<img src="https://img.shields.io/badge/Location-India-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<a href="mailto:sharmadevansh52005@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+<a href="https://leetcode.com/u/sharmaadevansh/">
+  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
+</a>
+
+</div>
+
+---
+
+## About
+
+I'm a Computer Science undergraduate interested in software engineering, full-stack development, and applied AI.
+
+I enjoy designing and developing end-to-end applications, working with backend systems, building intuitive user interfaces, and integrating intelligent capabilities into real-world products.
+
+My approach to software development focuses on writing maintainable code, understanding system architecture, solving engineering problems, and continuously learning new technologies.
+
+**Areas of Interest**
+- Full Stack & Backend Engineering
+- AI/ML Application Development
+- Data Structures & Algorithms
+- Database Design & API Development
+- System Design & Software Architecture
+- Cloud Infrastructure & DevOps
+
+Currently focused on building production-oriented projects and strengthening my software engineering fundamentals.
+
+---
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | C++, Java, Python, JavaScript, TypeScript |
+| Frontend | React.js, Next.js, Redux, Tailwind CSS, HTML, CSS |
+| Backend | Node.js, Express.js, Django, Flask |
+| Databases | MongoDB, MySQL, PostgreSQL, Firebase |
+| Cloud & DevOps | AWS, Docker, GitHub Actions, Linux |
+| Developer Tools | Git, GitHub, VS Code, Postman |
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,react,nextjs,redux,tailwind,nodejs,express,mongodb,mysql,postgres,docker,aws,linux,git,github&perline=10" />
+
+</div>
+
+---
+
+## Selected Projects
+
+### DevTracker
+**Developer Analytics & Progress Tracking Platform**
+
+A developer-focused platform designed to consolidate coding activity, monitor progress across programming platforms, and provide performance analytics.
+
+- Developer profiles and coding platform integrations.
+- Progress tracking and analytics dashboard.
+- User authentication and profile management.
+- Ranking and performance comparison.
+
+**Technologies:** React.js, Node.js, Express.js, MongoDB.
+
+### AI Investment Analytics
+**AI-Powered Financial Intelligence Platform**
+
+An investment analytics application designed to combine financial market data, portfolio analysis, and AI-driven insights into a unified dashboard.
+
+- Financial market data integration.
+- Portfolio analytics and visualization.
+- AI-powered investment insights.
+- Interactive data-driven dashboard.
+
+**Technologies:** Full Stack Development, AI/ML, Financial APIs.
+
+---
+
+## Problem Solving
+
+Consistently practicing Data Structures and Algorithms to improve analytical thinking, algorithmic efficiency, and problem-solving skills.
+
+<div align="center">
+
+<a href="https://leetcode.com/u/sharmaadevansh/">
+  <img src="https://img.shields.io/badge/450%2B-Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/sharmaadevansh"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:sharmadevansh52005@gmail.com"><img src="https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/sharmaadevansh"><img src="https://img.shields.io/badge/GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://leetcard.jacoblin.cool/sharmaadevansh?theme=dark&font=Baloo+2&ext=heatmap" width="65%" />
+
+</div>
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sharmaadevansh&show_icons=true&hide_border=true&theme=transparent&title_color=A78BFA&icon_color=A78BFA&text_color=9CA3AF" />
+
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=sharmaadevansh&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sharmaadevansh&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/sharmaadevansh?style=flat-square&color=6d28d9&label=FOLLOWERS&logo=github"/>
-<img src="https://img.shields.io/github/stars/sharmaadevansh?style=flat-square&color=4c1d95&label=STARS&logo=github"/>
-</div>
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharmaadevansh&layout=compact&hide_border=true&theme=transparent&title_color=A78BFA&text_color=9CA3AF" />
 
-About Me
+<br/><br/>
 
-I'm a B.Tech Computer Science student passionate about full-stack development, AI-powered applications, and competitive programming. I enjoy solving complex algorithmic problems and building scalable software that combines strong backend systems with intuitive user experiences.
-
-My interests span modern web technologies, AI/ML integration, system design, and data-driven applications. I enjoy working across the entire development lifecycle—from designing APIs and databases to building responsive frontends and deploying production-ready applications. I value clean architecture, efficient code, and creating solutions that deliver real-world impact.
-
-Alongside development, I actively practice data structures and algorithms through competitive programming and LeetCode, continuously strengthening my problem-solving and optimization skills.
-
-One of my notable projects is an AI-powered investment analytics platform that integrates live market data, generates portfolio insights, and visualizes analytics through a real-time dashboard. The project reflects my interest in combining AI, finance, API integrations, and modern web development to build practical, user-focused products.
-
-I'm currently focused on deepening my expertise in full-stack development, system design, and AI while preparing for software engineering internships and placement opportunities.
-
-Open To:
-
-
-Software Engineering (Full Stack / Backend) roles
-AI/ML Engineering & Applied ML roles
-Open source collaboration
-Freelance product engineering work
-
-
-
-Tech Stack
-
-Languages
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,html,css"/>
-Frontend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite,bootstrap"/>
-Backend & Databases
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,mongodb,mysql,postgres,firebase"/>
-Cloud, DevOps & Tooling
-
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,linux,vscode,postman"/>
-
-<div align="center">
-<a href="https://leetcode.com/u/sharmaadevansh/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sharmaadevansh&theme=github-compact&hide_border=true&area=true&color=A78BFA&line=8B5CF6" />
 
 </div>
 
-LeetCode Stats
+---
+
+## Currently Exploring
+
+- Advanced React and Next.js
+- Backend Architecture and System Design
+- Scalable Database Design
+- AI/ML Integration in Web Applications
+- Docker, CI/CD and Cloud Deployment
+
+---
+
+## Let's Connect
+
+I'm open to connecting with software engineers, developers, recruiters, and people building interesting products.
 
 <div align="center">
-<img src="https://leetcard.jacoblin.cool/sharmaadevansh?theme=dark&font=Baloo%202&ext=heatmap" width="60%"/>
-<br/>
-<img src="https://leetcode-stats-two.vercel.app/api?username=sharmaadevansh&theme=dark&card=true" width="60%"/>
-</div>
 
-GitHub Analytics
+<a href="mailto:sharmadevansh52005@gmail.com">Email</a> ·
+<a href="https://www.linkedin.com/in/sharmaadevansh">LinkedIn</a> ·
+<a href="https://github.com/sharmaadevansh">GitHub</a> ·
+<a href="https://leetcode.com/u/sharmaadevansh/">LeetCode</a>
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=sharmaadevansh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sharmaadevansh&theme=tokyonight&hide_border=true&background=0D1117&stroke=8B5CF6&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharmaadevansh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" width="60%"/>
-</div>
+<br/><br/>
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sharmaadevansh&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9D1D9"/>
-</div>
+*Engineering ideas into reality.*
 
-
-Connect
-
-<div align="center">
-<a href="mailto:sharmadevansh52005@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/sharmaadevansh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/sharmaadevansh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</div>
-
-<div align="center">
-"Code is the closest thing we have to turning ideas into reality."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 </div>
